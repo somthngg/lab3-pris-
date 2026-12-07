@@ -1,81 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1630" height="886" viewBox="0 0 1630 886" role="img">
 <title>До внедрения · A0</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker></defs>
+<defs><marker id="as-is-a0-535A63" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4.5 L0,9 Z" fill="#535A63"/></marker><marker id="as-is-a0-28557A" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4.5 L0,9 Z" fill="#28557A"/></marker><marker id="as-is-a0-222222" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4.5 L0,9 Z" fill="#222222"/></marker></defs>
 <rect width="100%" height="100%" fill="white"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#171717">
 <polyline points="294,78 294,148" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="294,78 294,148" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="294,78 294,148" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="325,817 325,228" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="325,817 325,228" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="325,817 325,228" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="517,78 517,278" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="517,78 517,278" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="517,78 517,278" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="548,817 548,358" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="548,817 548,358" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="548,817 548,358" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="740,78 740,408" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="740,78 740,408" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="740,78 740,408" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="771,817 771,488" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="771,817 771,488" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="771,817 771,488" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="963,78 963,538" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="963,78 963,538" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="963,78 963,538" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="994,817 994,618" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="994,817 994,618" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="994,817 994,618" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="1186,78 1186,668" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="1186,78 1186,668" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="1186,78 1186,668" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="1217,817 1217,748" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="1217,817 1217,748" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="1217,817 1217,748" fill="none" stroke="#535A63" stroke-width="1.6" marker-end="url(#as-is-a0-535A63)"/>
 <polyline points="17,189 229,189" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="17,189 229,189" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="17,189 229,189" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
 <polyline points="17,318 452,318" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="17,318 452,318" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="17,318 452,318" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
 <polyline points="17,590 898,590" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="17,590 898,590" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="17,590 898,590" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
 <polyline points="406,199 437,199 437,343 452,343" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="406,199 437,199 437,343 452,343" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="406,199 437,199 437,343 452,343" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#as-is-a0-222222)"/>
 <polyline points="406,171 418,171 418,466 675,466" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="406,171 418,171 418,466 675,466" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="406,171 418,171 418,466 675,466" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#as-is-a0-222222)"/>
 <polyline points="629,348 638,348 638,580 898,580" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="629,348 638,348 638,580 898,580" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="629,348 638,348 638,580 898,580" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#as-is-a0-222222)"/>
 <polyline points="1075,582 1100,582 1100,698 1121,698" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="1075,582 1100,582 1100,698 1121,698" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="1075,582 1100,582 1100,698 1121,698" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#as-is-a0-222222)"/>
 <polyline points="629,300 1609,300" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="629,300 1609,300" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="629,300 1609,300" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
 <polyline points="852,447 1609,447" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="852,447 1609,447" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="852,447 1609,447" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
 <polyline points="1298,721 1609,721" fill="none" stroke="white" stroke-width="8"/>
-<polyline points="1298,721 1609,721" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
-<rect x="229" y="148" width="177" height="80" fill="white" stroke="#222" stroke-width="1.8"/>
-<text x="317.5" y="182.0" text-anchor="middle" font-size="18">Подготовить</text><text x="317.5" y="204.0" text-anchor="middle" font-size="18">и открыть приём</text>
-<text x="397" y="220" text-anchor="end" font-size="14">A1</text>
-<rect x="452" y="278" width="177" height="80" fill="white" stroke="#222" stroke-width="1.8"/>
-<text x="540.5" y="312.0" text-anchor="middle" font-size="18">Сформировать</text><text x="540.5" y="334.0" text-anchor="middle" font-size="18">список записей</text>
-<text x="620" y="350" text-anchor="end" font-size="14">A2</text>
-<rect x="675" y="408" width="177" height="80" fill="white" stroke="#222" stroke-width="1.8"/>
-<text x="763.5" y="442.0" text-anchor="middle" font-size="18">Проинформировать</text><text x="763.5" y="464.0" text-anchor="middle" font-size="18">участников</text>
-<text x="843" y="480" text-anchor="end" font-size="14">A3</text>
-<rect x="898" y="538" width="177" height="80" fill="white" stroke="#222" stroke-width="1.8"/>
-<text x="986.5" y="572.0" text-anchor="middle" font-size="18">Провести защиту</text><text x="986.5" y="594.0" text-anchor="middle" font-size="18">и определить итог</text>
-<text x="1066" y="610" text-anchor="end" font-size="14">A4</text>
-<rect x="1121" y="668" width="177" height="80" fill="white" stroke="#222" stroke-width="1.8"/>
-<text x="1209.5" y="702.0" text-anchor="middle" font-size="18">Зафиксировать</text><text x="1209.5" y="724.0" text-anchor="middle" font-size="18">результат</text>
-<text x="1289" y="740" text-anchor="end" font-size="14">A5</text>
-<text x="294" y="30" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C1  Правила назначения</text><text x="294" y="51" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">приёма</text>
-<text x="325" y="840" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M1  Преподаватель,</text><text x="325" y="861" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">Google Таблица</text>
-<text x="517" y="30" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C2  Объявленные</text><text x="517" y="51" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">правила записи</text>
-<text x="548" y="840" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M2  Студенты, преподаватель,</text><text x="548" y="861" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">Google Таблица</text>
-<text x="740" y="30" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C3  Порядок публикации</text><text x="740" y="51" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">в чате</text>
-<text x="771" y="840" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M3  Преподаватель, чат</text>
-<text x="963" y="30" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C4  Критерии</text><text x="963" y="51" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защиты</text>
-<text x="994" y="840" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M4  Студент и</text><text x="994" y="861" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">преподаватель</text>
-<text x="1186" y="30" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C5  Порядок фиксации</text><text x="1186" y="51" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">результата</text>
-<text x="1217" y="840" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M5  Преподаватель</text>
-<text x="19" y="181" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I1  Параметры приёма</text>
-<text x="19" y="288" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I2  Сведения студента</text><text x="19" y="309" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">и название работы</text>
-<text x="19" y="560" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I3  Работа и материалы</text><text x="19" y="581" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защиты</text>
-<text x="444" y="218" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D1  Таблица</text><text x="444" y="239" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">для записи</text>
-<text x="430" y="436" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D2  Ссылка и</text><text x="430" y="457" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">условия приёма</text>
-<text x="659" y="549" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D4  Список</text><text x="659" y="570" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защит</text>
-<text x="1108" y="600" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D5  Решение по</text><text x="1108" y="621" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">посещению</text>
-<text x="1393" y="270" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O1  Проверенный список</text><text x="1393" y="291" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">в общей таблице</text>
-<text x="1393" y="417" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O2  Сообщение со</text><text x="1393" y="438" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">ссылкой в чате</text>
-<text x="1393" y="691" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O3  Зафиксированный</text><text x="1393" y="712" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">результат защиты</text>
+<polyline points="1298,721 1609,721" fill="none" stroke="#28557A" stroke-width="2" marker-end="url(#as-is-a0-28557A)"/>
+<rect x="229" y="148" width="177" height="80" fill="#f3f5f7" stroke="#222" stroke-width="1.8"/>
+<text x="317.5" y="182.0" text-anchor="middle" font-size="19" fill="#171717">Подготовить</text><text x="317.5" y="205.0" text-anchor="middle" font-size="19" fill="#171717">и открыть приём</text>
+<text x="397" y="220" text-anchor="end" font-size="14" fill="#171717">A1</text>
+<rect x="452" y="278" width="177" height="80" fill="#f3f5f7" stroke="#222" stroke-width="1.8"/>
+<text x="540.5" y="312.0" text-anchor="middle" font-size="19" fill="#171717">Сформировать</text><text x="540.5" y="335.0" text-anchor="middle" font-size="19" fill="#171717">список записей</text>
+<text x="620" y="350" text-anchor="end" font-size="14" fill="#171717">A2</text>
+<rect x="675" y="408" width="177" height="80" fill="#f3f5f7" stroke="#222" stroke-width="1.8"/>
+<text x="763.5" y="442.0" text-anchor="middle" font-size="19" fill="#171717">Проинформировать</text><text x="763.5" y="465.0" text-anchor="middle" font-size="19" fill="#171717">участников</text>
+<text x="843" y="480" text-anchor="end" font-size="14" fill="#171717">A3</text>
+<rect x="898" y="538" width="177" height="80" fill="#f3f5f7" stroke="#222" stroke-width="1.8"/>
+<text x="986.5" y="572.0" text-anchor="middle" font-size="19" fill="#171717">Провести защиту</text><text x="986.5" y="595.0" text-anchor="middle" font-size="19" fill="#171717">и определить итог</text>
+<text x="1066" y="610" text-anchor="end" font-size="14" fill="#171717">A4</text>
+<rect x="1121" y="668" width="177" height="80" fill="#f3f5f7" stroke="#222" stroke-width="1.8"/>
+<text x="1209.5" y="702.0" text-anchor="middle" font-size="19" fill="#171717">Зафиксировать</text><text x="1209.5" y="725.0" text-anchor="middle" font-size="19" fill="#171717">результат</text>
+<text x="1289" y="740" text-anchor="end" font-size="14" fill="#171717">A5</text>
+<text x="294" y="30" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C1  Правила</text><text x="294" y="52" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">назначения приёма</text>
+<text x="325" y="840" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M1  Преподаватель,</text><text x="325" y="862" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">Google Таблица</text>
+<text x="517" y="30" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C2  Объявленные</text><text x="517" y="52" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">правила записи</text>
+<text x="548" y="840" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M2  Студенты,</text><text x="548" y="862" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">преподаватель и таблица</text>
+<text x="740" y="30" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C3  Порядок публикации</text><text x="740" y="52" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">в чате</text>
+<text x="771" y="840" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M3  Преподаватель, чат</text>
+<text x="963" y="30" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C4  Критерии</text><text x="963" y="52" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защиты</text>
+<text x="994" y="840" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M4  Студент и</text><text x="994" y="862" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">преподаватель</text>
+<text x="1186" y="30" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C5  Порядок фиксации</text><text x="1186" y="52" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">результата</text>
+<text x="1217" y="840" text-anchor="middle" font-size="18" fill="#535A63" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M5  Преподаватель</text>
+<text x="19" y="181" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I1  Параметры приёма</text>
+<text x="19" y="288" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I2  Сведения студента</text><text x="19" y="310" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">и название работы</text>
+<text x="19" y="560" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I3  Работа и материалы</text><text x="19" y="582" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защиты</text>
+<text x="444" y="218" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D1  Таблица</text><text x="444" y="240" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">для записи</text>
+<text x="430" y="436" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D2  Ссылка и</text><text x="430" y="458" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">условия приёма</text>
+<text x="659" y="549" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D4  Список</text><text x="659" y="571" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">защит</text>
+<text x="1108" y="600" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D5  Решение по</text><text x="1108" y="622" text-anchor="start" font-size="18" fill="#222222" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">посещению</text>
+<text x="1393" y="270" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O1  Проверенный список</text><text x="1393" y="292" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">в общей таблице</text>
+<text x="1393" y="417" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O2  Сообщение со</text><text x="1393" y="439" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">ссылкой в чате</text>
+<text x="1393" y="691" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O3  Зафиксированный</text><text x="1393" y="713" text-anchor="start" font-size="18" fill="#28557A" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">результат защиты</text>
 </g></svg>
