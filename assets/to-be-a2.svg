@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="670" viewBox="0 0 1460 670" role="img">
+<title>После внедрения · A2</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<polyline points="355,75 355,153" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="355,75 355,153" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="990,595 379,595 379,239" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="990,595 379,595 379,239" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="355,75 661,75 661,292" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="355,75 661,75 661,292" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="990,595 685,595 685,378" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="990,595 685,595 685,378" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="355,75 966,75 966,431" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="355,75 966,75 966,431" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="990,595 990,517" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="990,595 990,517" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="17,190 270,190" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="17,190 270,190" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="17,345 576,345" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="17,345 576,345" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="498,197 533,197 533,334 576,334" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="498,197 533,197 533,334 576,334" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="804,336 839,336 839,473 881,473" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="804,336 839,336 839,473 881,473" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="804,310 1438,310" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="804,310 1438,310" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="804,358 1438,358" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="804,358 1438,358" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="1109,476 1438,476" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="1109,476 1438,476" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="721,116 721,292" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="721,116 721,292" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polyline points="498,217 549,217 549,404 858,404 858,457 881,457" fill="none" stroke="white" stroke-width="8"/>
+<polyline points="498,217 549,217 549,404 858,404 858,457 881,457" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#arrow)"/>
+<circle cx="355" cy="75" r="2.8" fill="#222"/>
+<circle cx="661" cy="75" r="2.8" fill="#222"/>
+<circle cx="990" cy="595" r="2.8" fill="#222"/>
+<circle cx="685" cy="595" r="2.8" fill="#222"/>
+<rect x="270" y="153" width="228" height="86" fill="white" stroke="#222" stroke-width="1.8"/>
+<text x="384.0" y="190.0" text-anchor="middle" font-size="18">Проверить профиль,</text><text x="384.0" y="212.0" text-anchor="middle" font-size="18">группу и запрос</text>
+<text x="489" y="231" text-anchor="end" font-size="14">A21</text>
+<rect x="576" y="292" width="228" height="86" fill="white" stroke="#222" stroke-width="1.8"/>
+<text x="690.0" y="329.0" text-anchor="middle" font-size="18">Обработать запрос</text><text x="690.0" y="351.0" text-anchor="middle" font-size="18">на изменение записи</text>
+<text x="795" y="370" text-anchor="end" font-size="14">A22</text>
+<rect x="881" y="431" width="228" height="86" fill="white" stroke="#222" stroke-width="1.8"/>
+<text x="995.0" y="468.0" text-anchor="middle" font-size="18">Показать итог</text><text x="995.0" y="490.0" text-anchor="middle" font-size="18">и актуальные слоты</text>
+<text x="1100" y="509" text-anchor="end" font-size="14">A23</text>
+<text x="355" y="32" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">C2  Права, правила</text><text x="355" y="53" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">слотов и записи</text>
+<text x="990" y="622" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">M2  Студент, сайт и БД,</text><text x="990" y="643" text-anchor="middle" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">университетский вход</text>
+<text x="19" y="161" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">I2  Запрос студента</text><text x="19" y="182" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">и название работы</text>
+<text x="19" y="316" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D1  Слоты и</text><text x="19" y="337" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">статус приёма</text>
+<text x="541" y="215" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">  Проверенный</text><text x="541" y="236" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">запрос</text>
+<text x="848" y="387" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">  Итог изменения</text>
+<text x="1230" y="281" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D3  Данные для</text><text x="1230" y="302" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">напоминания</text>
+<text x="1230" y="329" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D4  Подтверждённые</text><text x="1230" y="350" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">записи</text>
+<text x="1140" y="447" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">O1  Актуальные слоты, подтверждение</text><text x="1140" y="468" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">или отказ</text>
+<text x="731" y="134" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">D6  Статус результата</text>
+<text x="634" y="397" text-anchor="start" font-size="17" paint-order="stroke" stroke="white" stroke-width="8" stroke-linejoin="round">  Причина отказа</text>
+</g></svg>
